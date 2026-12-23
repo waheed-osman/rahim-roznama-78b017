@@ -1,0 +1,51 @@
+name: rahim_roznama
+description: A comprehensive Islamic, cultural, health, and daily productivity app inspired by Roznama.
+version: 1.0.0+1
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  provider: ^6.1.5
+  intl: any
+  adhan_dart: ^1.0.1
+  hijri: ^3.0.0
+  url_launcher: ^6.3.2
+  mobile_scanner: ^5.2.3
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/factory/
+    - assets/clone/
+    - assets/clone/assets/Animation/
+    - assets/clone/NativeAssetsManifest.json
+    - assets/clone/assets/Animation/alarm.json
+    - assets/clone/assets/Animation/bookmark.json
+    - assets/clone/assets/Animation/calories.json
+    - assets/clone/assets/Animation/click.json
+    - assets/clone/assets/Animation/delete.json
+    - assets/clone/assets/Animation/home_add.json
+    - assets/clone/assets/Animation/list.json
+    - assets/clone/assets/Animation/pregnancy.json
+    - assets/clone/assets/Animation/search_icon.json
+    - assets/clone/assets/Animation/setting.json
+    - assets/clone/assets/Animation/share.json
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#1A237E"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  min_sdk_android: 21
