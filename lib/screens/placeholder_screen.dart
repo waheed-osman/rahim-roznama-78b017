@@ -178,7 +178,7 @@ class _PlaceholderScreenState extends State<PlaceholderScreen> {
                     value: value,
                     child: Text(value),
                   );
-                }).toList,
+                }).toList(),
                 onChanged: (newValue) {
                   setState(() {
                     _selectedConversion = newValue!;
@@ -331,7 +331,6 @@ class _PlaceholderScreenState extends State<PlaceholderScreen> {
               SizedBox(
                 height: 200,
                 child: _dynamicItems.isEmpty
-                    .isEmpty // fixed check
                     ? const Center(child: Text('لا توجد عناصر مضافة حالياً. أضف عنصراً للأعلى.'))
                     : ListView.builder(
                         itemCount: _dynamicItems.length,

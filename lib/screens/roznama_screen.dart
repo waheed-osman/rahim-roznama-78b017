@@ -71,7 +71,7 @@ class RoznamaScreen extends StatelessWidget {
                     crossAxisSpacing: 10,
                     mainAxisSpacing: 10,
                     shrinkWrap: true,
-                    physics: const NeverScrollableScrollPhysics,
+                    physics: const NeverScrollableScrollPhysics(),
                     childAspectRatio: 1.3,
                     children: [
                       _buildPrayerCard('الفجر', '04:35 ص', Icons.wb_twilight_rounded),
